@@ -6,17 +6,17 @@
         "&&",
         "global:opk_days",
         "count<",
-        5
+        7
     ],
     "elements": [
         {
             "type": "Text",
-            "text": "You need to choose 5 different ovulation test days. Please choose all 5 again."
+            "text": "You need to choose 7 different ovulation test days. Please choose all 7 again."
         },
         {
             "type": "Buttons",
             "buttons": [
-                "flow://flows/configs_test/4::Choose my 5 days"
+                "flow://flows/configs_test/4::Choose my 7 days"
             ],
             "output_name": "config_opk_check"
         }
